@@ -265,7 +265,8 @@ available (currently being updated for BPv7).
 
 - **Publications:** see the [List of Papers](./List-of-Papers.md) for key
   DTN and ION references.
-- **License:** ION is released under the MIT License; see the
-  [LICENSE](./License.md).
+- **License:** ION is distributed under the
+  [BSD 3-Clause License](https://github.com/nasa-jpl/ION-DTN/blob/integration/license.txt).
+  See the [additional notices](./License.md) for the export and QCBOR notices.
 - **Contributing:** see the [ION Coding Guide](./ION-Coding-Guide.md) for
   conventions when submitting changes.
